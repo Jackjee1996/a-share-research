@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T00:16:57.378590+00:00",
+  "generated_at_utc": "2026-12-02T09:19:17.858544+00:00",
   "requested_symbols": [
     "sh600519",
     "sz000001",
@@ -25,6 +25,6 @@
     "sz300750"
   ],
   "failures": {},
-  "rows": 1200,
+  "rows": 1209,
   "note": "Tencent qfq daily K-lines; no turnover amount. Volume units differ for STAR Market."
 }
